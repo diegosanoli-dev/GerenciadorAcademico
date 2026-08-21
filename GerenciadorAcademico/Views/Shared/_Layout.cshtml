@@ -1,0 +1,24 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Gerenciador Acadêmico</title>
+    <link rel="stylesheet" href="/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="nav">
+                <a class="brand" aasp-controller="Projetos" asp-action="Index">Gerenciador Acadêmico</a>
+                <a class="" asp-controller="Projetos" asp-action="Index">Projetos</a>
+                <a class="" asp-controller="Projetos" asp-action="Cadastrar">Novo Projeto</a>
+        </nav>
+    </header>
+
+        <main class="container">
+            @RenderBody()
+        </main>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
